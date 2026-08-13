@@ -205,7 +205,7 @@ Sistem bilgilerimi getir
 
 ModelPicker gerekli aracı çağırarak gerçek sistem özelliklerini getirir.
 
-![Sistem bilgileri](./1.png)
+![Sistem bilgileri](./images/1.png)
 
 ---
 
@@ -231,7 +231,7 @@ Test sisteminde ölçülen model VRAM kullanımı:
 2.96 GB
 ```
 
-![VRAM ölçümü](./2.png)
+![VRAM ölçümü](./images/2.png)
 
 ---
 
@@ -258,7 +258,7 @@ Tool calling : Başarılı
 VRAM         : 2.96 GB
 ```
 
-![Benchmark](./3.png)
+![Benchmark](./images/3.png)
 
 ---
 
@@ -281,11 +281,11 @@ Bu senaryoda ModelPicker:
 6. Yeterli teknik veri yoksa kesin uygunluk iddiası üretmez.
 
 
-![Web araştırması - 1](./4-1.png)
+![Web araştırması - 1](./images/4-1.png)
 
-![Web araştırması - 2](./4-2.png)
+![Web araştırması - 2](./images/4-2.png)
 
-![Web araştırması - 3](./4-3.png)
+![Web araştırması - 3](./images/4-3.png)
 
 ---
 
